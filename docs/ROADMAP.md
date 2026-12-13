@@ -31,7 +31,7 @@ Code:
 
 Ship something on day one, even if it's ugly.
 - [x] Scaffold Next.js + TypeScript + Tailwind; deploy "hello world" to Vercel
-- [ ] Supabase project; first migration (schools, teams, events)
+- [x] Supabase project; first migration (schools, teams, events)
 - [ ] Save `fdu-calendar.ics` as a test fixture
 - [ ] ICS importer: parse, detect sport/opponent/home, upsert by UID, with tests
 - [ ] Protected API route `/api/sync`, plus a daily GitHub Actions workflow that calls it
