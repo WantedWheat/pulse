@@ -56,7 +56,8 @@ Fill these in as the project grows.
 - `npm run lint`: lint
 - `npm test`: run tests (not set up yet; Vitest arrives with the ICS importer)
 - `npx supabase migration new <name>`: create a new migration file in `supabase/migrations/` (the CLI is a pinned dev dependency; config is `supabase/config.jsonc`)
-- `npx supabase db push`: apply migrations to the linked project, only after the PR is merged
+- `npx supabase db push --remote --dry-run`, then `npx supabase db push --remote`: apply migrations to the linked (real) project, only from `main` after the PR is merged. Without `--remote`, CLI v3 targets a local Docker database
+- `npx supabase migration list --remote`: compare local migration files with what the real project has applied
 
 Supabase projects: `pulse-dev` (ref `xdfihtskauovpzzkoouj`) is for trying migrations first; the real project (ref `lrnqpyihfpeaxxosvkbj`) only gets migrations through `db push` from `main`. No local Docker stack yet.
 
