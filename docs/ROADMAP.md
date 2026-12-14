@@ -32,8 +32,8 @@ Code:
 Ship something on day one, even if it's ugly.
 - [x] Scaffold Next.js + TypeScript + Tailwind; deploy "hello world" to Vercel
 - [x] Supabase project; first migration (schools, teams, events)
-- [ ] Save `fdu-calendar.ics` as a test fixture
-- [ ] ICS importer: parse, detect sport/opponent/home, upsert by UID, with tests
+- [x] Save `fdu-calendar.ics` as a test fixture
+- [x] ICS importer: parse, detect sport/opponent/home, upsert by UID, with tests
 - [ ] Protected API route `/api/sync`, plus a daily GitHub Actions workflow that calls it
 - [ ] Calendar page: "This week's home games," list by date, filter by sport and Home/Away
 - [ ] Seed the teams table (all FDU teams, with roster sizes from fduknights.com)

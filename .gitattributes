@@ -1,0 +1,2 @@
+# Calendar fixtures must stay byte-for-byte as downloaded (ICS uses CRLF line endings).
+*.ics -text

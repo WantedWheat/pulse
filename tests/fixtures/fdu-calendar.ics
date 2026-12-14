@@ -1,0 +1,1953 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//SIDEARM Sports//NONSGML SIDEARM//EN
+X-WR-CALNAME:Fairleigh Dickinson University Athletics
+X-PUBLISHED-TTL:PT120M
+BEGIN:VEVENT
+UID:vcal_13362-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+LOCATION:Bethlehem\, Pa. , Goodman Cross Country Course
+SUMMARY:[N] Fairleigh Dickinson University Men's Cross Country  NCAA Regionals
+DESCRIPTION:[N] Fairleigh Dickinson University Men's Cross Country  NCAA Regionals\n 25th of 26 Teams \n
+URL:https://fduknights.com/calendar.aspx?game_id=13362&amp;sport_id=4
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13514-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T140000Z
+DTEND:20261113T170000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs LIU
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs LIU\nL 891-917 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13514&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13585-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T150000Z
+DTEND:20261113T180000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Le Moyne
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Le Moyne\nW 907-904 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13585&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13586-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T160000Z
+DTEND:20261113T190000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Niagara
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Niagara\nL 925-968 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13586&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13587-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T170000Z
+DTEND:20261113T200000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Monmouth
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Monmouth\nL 939-1058 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13587&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13588-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T180000Z
+DTEND:20261113T210000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Wagner
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Wagner\nW 897-687 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13588&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13337-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261113T230000Z
+DTEND:20261114T010000Z
+LOCATION:Syracuse\, N.Y., Ted Grant Court
+SUMMARY:[W] Fairleigh Dickinson University Women's Volleyball at Le Moyne
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Volleyball at Le Moyne\nW 3-0\nStreaming Video: https://necfrontrow.com/game/16611\n
+URL:https://fduknights.com/calendar.aspx?game_id=13337&amp;sport_id=17
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13478-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T010000Z
+DTEND:20261114T030000Z
+LOCATION:Norman\, Okla., Lloyd Noble Center
+SUMMARY:[L] Fairleigh Dickinson University Men's Basketball at Oklahoma
+DESCRIPTION:[L] Fairleigh Dickinson University Men's Basketball at Oklahoma\nL 58-74\nTV: SEC Network+\nStreaming Audio: https://thevarsitynetwork.com/audioapplink/source/university-of-oklahoma:oas-1680/content/oklahoma:allaccess-Live-2578\n
+URL:https://fduknights.com/calendar.aspx?game_id=13478&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13515-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T140000Z
+DTEND:20261114T170000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Mercyhurst
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Mercyhurst\nW 989-971 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13515&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13589-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T150000Z
+DTEND:20261114T180000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Duquesne
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Duquesne\nL 896-948 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13589&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13590-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T160000Z
+DTEND:20261114T190000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs LIU
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs LIU\nW 907-899 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13590&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13591-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T170000Z
+DTEND:20261114T200000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Le Moyne 
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Le Moyne \nW 1058-950 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13591&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13592-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T180000Z
+DTEND:20261114T210000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Niagara
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Niagara\nL 829-1081 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13592&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13338-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261114T180000Z
+DTEND:20261114T200000Z
+LOCATION:Syracuse\, N.Y., Ted Grant Court
+SUMMARY:[W] Fairleigh Dickinson University Women's Volleyball at Le Moyne
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Volleyball at Le Moyne\nW 3-0\nStreaming Video: https://necfrontrow.com/game/16612\n
+URL:https://fduknights.com/calendar.aspx?game_id=13338&amp;sport_id=17
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13516-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T140000Z
+DTEND:20261115T170000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Monmouth
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Monmouth\nW 917-842 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13516&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13593-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T150000Z
+DTEND:20261115T180000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Wagner
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Wagner\nW 915-808 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13593&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13594-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T160000Z
+DTEND:20261115T190000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Mercyhurst
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Mercyhurst\nL 958-976 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13594&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13595-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T170000Z
+DTEND:20261115T200000Z
+LOCATION:Mount Joy\, Pa., Clearview Lanes
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Duquesne 
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Duquesne \nW 1070-1001 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13595&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13492-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T180000Z
+DTEND:20261115T200000Z
+LOCATION:Brookville\, N.Y., LIU Soccer Park
+SUMMARY:[W] Fairleigh Dickinson University Men's Soccer at LIU - Final
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Soccer at LIU - Final\nW 1-0\nStreaming Video: https://www.espn.com/watch/player/_/id/96374da0-077a-48e6-9254-93e835e94506\n
+URL:https://fduknights.com/calendar.aspx?game_id=13492&amp;sport_id=6
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13494-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T180000Z
+DTEND:20261115T200000Z
+LOCATION:New Britain\, Conn., Arute Field 
+SUMMARY:[T] Fairleigh Dickinson University Women's Soccer at #1 Central Connecticut  - Championship 
+DESCRIPTION:[T] Fairleigh Dickinson University Women's Soccer at #1 Central Connecticut  - Championship \nT 1-1 (CCSU Wins 7-6 on PKs)\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/catalog/89269693-c595-3182-a8c1-d3d2a183b2bd/ncaa-women-s-soccer#bucketId=7\n
+URL:https://fduknights.com/calendar.aspx?game_id=13494&amp;sport_id=14
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13462-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261115T180000Z
+DTEND:20261115T200000Z
+LOCATION:Columbus\, Ohio,  Schottenstein Center
+SUMMARY:[L] Fairleigh Dickinson University Women's Basketball at Ohio State
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Basketball at Ohio State\nL 49-93\nTV: B1G+\nStreaming Video: https://www.bigtenplus.com/en-int/page/home\n
+URL:https://fduknights.com/calendar.aspx?game_id=13462&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13463-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261118T000000Z
+DTEND:20261118T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Women's Basketball vs Rider
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Basketball vs Rider\nW 63-54\nTV: YES Network\nRadio: WFDU\nStreaming Video: http://fduknights.com/calendar.ashx/Yesnetwork.com\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\n
+URL:https://fduknights.com/calendar.aspx?game_id=13463&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13479-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261119T000000Z
+DTEND:20261119T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Men's Basketball vs NJIT
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Basketball vs NJIT\nW 78-66\nTV: NEC Front Row\nStreaming Video: https://necfrontrow.com/game/16909\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\n
+URL:https://fduknights.com/calendar.aspx?game_id=13479&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13596-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T000000Z
+DTEND:20261120T020000Z
+LOCATION:Ithaca\, N.Y. , Berman Field
+SUMMARY:[L] Fairleigh Dickinson University Men's Soccer at Cornell - First Round
+DESCRIPTION:[L] Fairleigh Dickinson University Men's Soccer at Cornell - First Round\nL 0-6\nStreaming Video: https://www.espn.com/watch/player/_/id/ba128d9f-4183-4883-98f9-52043df69c64\n
+URL:https://fduknights.com/calendar.aspx?game_id=13596&amp;sport_id=6
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13464-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T010000Z
+DTEND:20261120T030000Z
+LOCATION:Baton Rouge\, La., Pete Maravich Assembly Center
+SUMMARY:[L] Fairleigh Dickinson University Women's Basketball at LSU
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Basketball at LSU\nL 33-91\nTV: SECN+\nRadio: LSU Sports Radio\nStreaming Video: https://www.espn.com/watch/player/_/id/1537c4de-1f9d-473b-acc0-3244d3b751c6\nStreaming Audio: https://lsusports.net/leanstream\n
+URL:https://fduknights.com/calendar.aspx?game_id=13464&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13517-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T140000Z
+DTEND:20261120T170000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Adelphi 
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Adelphi \nL 986-999 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13517&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13612-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T150000Z
+DTEND:20261120T180000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Youngstown State
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Youngstown State\nW 1014-850 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13612&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13613-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T160000Z
+DTEND:20261120T190000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Molloy
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Molloy\nW 940-803 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13613&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13614-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T170000Z
+DTEND:20261120T200000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Kutztown
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Kutztown\nL 924-946 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13614&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13615-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261120T180000Z
+DTEND:20261120T210000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Sacred Heart
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Sacred Heart\nL 983-996 (Baker Total Pinfall)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13615&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13504-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T000000Z
+DTEND:20261121T020000Z
+LOCATION:Brooklyn\, N.Y., Brooklyn Athletics Center
+SUMMARY:[W] Fairleigh Dickinson University Women's Volleyball vs #3 New Haven - NEC Semifinals
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Volleyball vs #3 New Haven - NEC Semifinals\nW 3-0\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/player/_/id/bfa94f3d-ba0e-47e8-bfbb-1c02ecaf3cad\n
+URL:https://fduknights.com/calendar.aspx?game_id=13504&amp;sport_id=17
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13505-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+LOCATION:Brooklyn\, NY
+SUMMARY:[W] Fairleigh Dickinson University Women's Volleyball at #1 LIU - Championship 
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Volleyball at #1 LIU - Championship \nW 3-2\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/player/_/id/6514c2bf-a38c-4cac-aee5-05dea741b509\n
+URL:https://fduknights.com/calendar.aspx?game_id=13505&amp;sport_id=17
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13518-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T143000Z
+DTEND:20261121T173000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Jacksonville State
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Jacksonville State\nL 999-1124 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13518&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13616-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T153000Z
+DTEND:20261121T183000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Vanderbilt
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Vanderbilt\nW 968-939 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13616&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13617-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T163000Z
+DTEND:20261121T193000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs William Smith
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs William Smith\nL 889-959 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13617&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13618-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T173000Z
+DTEND:20261121T203000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Arkansas State
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Arkansas State\nL 1006-983 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13618&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13619-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261121T183000Z
+DTEND:20261121T213000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Bryant
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Bryant\nW 974-929 (Traditional)\nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13619&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13519-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T140000Z
+DTEND:20261122T170000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[W] Fairleigh Dickinson University Women's Bowling vs Youngstown State 
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Bowling vs Youngstown State \nW 4-0 (Baker Best-of-Seven) \nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13519&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13621-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T150000Z
+DTEND:20261122T180000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Sacred Heart
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Sacred Heart\nL 0-4 (Baker Best-of-Seven) \nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13621&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13502-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T150000Z
+DTEND:20261122T180000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[W] Fairleigh Dickinson University Women's Fencing vs LIU
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Fencing vs LIU\nW 18-8\n
+URL:https://fduknights.com/calendar.aspx?game_id=13502&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13622-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T160000Z
+DTEND:20261122T190000Z
+LOCATION:Hackensack\, N.J., Bowler City
+SUMMARY:[L] Fairleigh Dickinson University Women's Bowling vs Monmouth 
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Bowling vs Monmouth \nL 2-4 (Baker Best-of-Seven) \nTV: KnightVision\nStreaming Video: https://www.youtube.com/@FDUKnightVision\n
+URL:https://fduknights.com/calendar.aspx?game_id=13622&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13623-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T160000Z
+DTEND:20261122T190000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[L] Fairleigh Dickinson University Women's Fencing vs Wellesley College
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Fencing vs Wellesley College\nL 6-21\n
+URL:https://fduknights.com/calendar.aspx?game_id=13623&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13624-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T170000Z
+DTEND:20261122T200000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[W] Fairleigh Dickinson University Women's Fencing vs Yeshiva University
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Fencing vs Yeshiva University\nW 26-1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13624&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13625-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T180000Z
+DTEND:20261122T210000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[L] Fairleigh Dickinson University Women's Fencing vs Wagner College
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Fencing vs Wagner College\nL 5-22\n
+URL:https://fduknights.com/calendar.aspx?game_id=13625&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13626-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T193000Z
+DTEND:20261122T223000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[W] Fairleigh Dickinson University Women's Fencing vs Stevens
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Fencing vs Stevens\nW 16-11\n
+URL:https://fduknights.com/calendar.aspx?game_id=13626&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13627-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T213000Z
+DTEND:20261123T003000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[L] Fairleigh Dickinson University Women's Fencing at Vassar College
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Fencing at Vassar College\nL 10-17\n
+URL:https://fduknights.com/calendar.aspx?game_id=13627&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13628-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261122T223000Z
+DTEND:20261123T013000Z
+LOCATION:Poughkeepsie\, NY, Walker Field House
+SUMMARY:[L] Fairleigh Dickinson University Women's Fencing vs Tufts University
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Fencing vs Tufts University\nL 8-19\n
+URL:https://fduknights.com/calendar.aspx?game_id=13628&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13480-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261124T000000Z
+DTEND:20261124T020000Z
+LOCATION:New Rochelle\, N.Y., Hynes Athletics Center
+SUMMARY:[W] Fairleigh Dickinson University Men's Basketball at Iona
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Basketball at Iona\nW 49-46\nTV: ESPN+\nStreaming Video: https://www.espn.com/search/_/q/Iona/o/watch\nStreaming Audio: https://wiur-sports.mixlr.com/\n
+URL:https://fduknights.com/calendar.aspx?game_id=13480&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13465-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261124T000000Z
+DTEND:20261124T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Women's Basketball vs Saint Peter's
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Basketball vs Saint Peter's\nW 52-48\nTV: NEC Front Row\nRadio: WFDU\nStreaming Video: https://necfrontrow.com/game/16917\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\n
+URL:https://fduknights.com/calendar.aspx?game_id=13465&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13481-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261125T170000Z
+DTEND:20261125T190000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Men's Basketball vs Vermont State Randolph
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Basketball vs Vermont State Randolph\nW 123-48\nTV: NEC Front Row\nStreaming Video: https://necfrontrow.com/game/16920\n
+URL:https://fduknights.com/calendar.aspx?game_id=13481&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13466-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261129T180000Z
+DTEND:20261129T200000Z
+LOCATION:West Long Branch\, N.J., OceanFirst Bank Center
+SUMMARY:[L] Fairleigh Dickinson University Women's Basketball at Monmouth
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Basketball at Monmouth\nL 46-54\nTV: Flo|College\nStreaming Video: https://go.flocollege.com/teams/caa-monmouth?utm_medium=partner&utm_source=multiple&utm_content=school-landing-page&utm_term=monmouth\n
+URL:https://fduknights.com/calendar.aspx?game_id=13466&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13482-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261201T000000Z
+DTEND:20261201T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Men's Basketball vs Binghamton
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Basketball vs Binghamton\nW 76-70\nTV: NEC Front Row\nStreaming Video: https://necfrontrow.com/game/16921\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13482&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13578-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261202T200000Z
+DTEND:20261203T010000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Track & Field vs Knights Midweek Clash
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field vs Knights Midweek Clash\n
+URL:https://fduknights.com/calendar.aspx?game_id=13578&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13571-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261202T200000Z
+DTEND:20261202T230000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Track & Field vs Knights Midweek Clash
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field vs Knights Midweek Clash\n
+URL:https://fduknights.com/calendar.aspx?game_id=13571&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13467-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261202T230000Z
+DTEND:20261203T010000Z
+LOCATION:Easton\, Pa., Kirby Sports Center
+SUMMARY:[W] Fairleigh Dickinson University Women's Basketball at Lafayette
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Basketball at Lafayette\nW 54-50\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/player/_/id/e3fe602e-f342-46f9-a204-b7baf5b384a9\n
+URL:https://fduknights.com/calendar.aspx?game_id=13467&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13620-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261204T010000Z
+DTEND:20261204T030000Z
+LOCATION:Lincoln\, Neb., Bob Devaney Sports Center
+SUMMARY:[L] Fairleigh Dickinson University Women's Volleyball vs Nebraska - First Round
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Volleyball vs Nebraska - First Round\nL 0-3\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/player/_/eventCalendarId/401933280?gameId=401933280&sourceLang=en&om-navmethod=espn:globalsearch:results\nStreaming Audio: https://huskers.com/listen\n
+URL:https://fduknights.com/calendar.aspx?game_id=13620&amp;sport_id=17
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13572-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261204T170000Z
+DTEND:20261206T000000Z
+LOCATION:Bethlehem\, Pa. , Rauch Fieldhouse 
+SUMMARY:Fairleigh Dickinson University Men's Track & Field at Fast Times Before Finals
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field at Fast Times Before Finals\n
+URL:https://fduknights.com/calendar.aspx?game_id=13572&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13579-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261204T170000Z
+DTEND:20261206T000000Z
+LOCATION:Bethlehem\, Pa., Rauch Fieldhouse 
+SUMMARY:Fairleigh Dickinson University Women's Track & Field at Fast Times Before Finals
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field at Fast Times Before Finals\n
+URL:https://fduknights.com/calendar.aspx?game_id=13579&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13483-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261205T000000Z
+DTEND:20261205T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[W] Fairleigh Dickinson University Men's Basketball vs Lafayette
+DESCRIPTION:[W] Fairleigh Dickinson University Men's Basketball vs Lafayette\nW 78-74\nTV: YES\nStreaming Video: https://necfrontrow.com/game/16928\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13483&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13468-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+LOCATION:Dover\, Del. , Memorial Hall / Bayhealth Court
+SUMMARY:[W] Fairleigh Dickinson University Women's Basketball at Delaware State
+DESCRIPTION:[W] Fairleigh Dickinson University Women's Basketball at Delaware State\nW 63-43\nTV: MEAC Network\nStreaming Video: https://watch.meacsports.com/\n
+URL:https://fduknights.com/calendar.aspx?game_id=13468&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13484-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261208T000000Z
+DTEND:20261208T020000Z
+LOCATION:New York\, N.Y., Rose Hill Gym
+SUMMARY:[L] Fairleigh Dickinson University Men's Basketball at Fordham
+DESCRIPTION:[L] Fairleigh Dickinson University Men's Basketball at Fordham\nL 88-89\nTV: ESPN+\nStreaming Video: https://www.espn.com/watch/player/_/id/783fc214-151a-48c5-a8a3-884eb57e4864\n
+URL:https://fduknights.com/calendar.aspx?game_id=13484&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13469-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261210T000000Z
+DTEND:20261210T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:[L] Fairleigh Dickinson University Women's Basketball vs NJIT
+DESCRIPTION:[L] Fairleigh Dickinson University Women's Basketball vs NJIT\nL 46-48\nTV: NEC Front Row\nRadio: WFDU\nStreaming Video: https://necfrontrow.com/watch.html?e=f03bfe15-d34e-4792-bb3e-98f3189542bd\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\n
+URL:https://fduknights.com/calendar.aspx?game_id=13469&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13580-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261211T150000Z
+DTEND:20261211T200000Z
+LOCATION:New York\, N.Y., New York Armory
+SUMMARY:Fairleigh Dickinson University Women's Track & Field vs FDU Team Challenge
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field vs FDU Team Challenge\n
+URL:https://fduknights.com/calendar.aspx?game_id=13580&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13573-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261211T150000Z
+DTEND:20261211T180000Z
+LOCATION:New York\, N.Y., New York Armory
+SUMMARY:Fairleigh Dickinson University Men's Track & Field vs FDU Team Challenge
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field vs FDU Team Challenge\n
+URL:https://fduknights.com/calendar.aspx?game_id=13573&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13486-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+LOCATION:Baltimore\, Md., Reitz Arena
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Loyola (Md.)
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Loyola (Md.)\nTV: ESPN+\n
+URL:https://fduknights.com/calendar.aspx?game_id=13486&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13471-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261219T213000Z
+DTEND:20261219T233000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Youngstown State 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Youngstown State \n
+URL:https://fduknights.com/calendar.aspx?game_id=13471&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13472-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs FDU Holiday Classic Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs FDU Holiday Classic Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13472&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13487-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261220T210000Z
+DTEND:20261220T230000Z
+LOCATION:Lincoln\, Neb., Pinnacle Bank Arena
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Nebraska
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Nebraska\nTV: BTN\nStreaming Video: https://www.foxsports.com/live/btn\n
+URL:https://fduknights.com/calendar.aspx?game_id=13487&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13488-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261223T000000Z
+DTEND:20261223T020000Z
+LOCATION:Bloomington\, Ind., Simon Skjodt Assembly Hall
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Indiana
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Indiana\nTV: B1G+\nStreaming Video: https://www.bigtenplus.com/en-int/page/home\n
+URL:https://fduknights.com/calendar.aspx?game_id=13488&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13489-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261228T170000Z
+DTEND:20261228T190000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Manhattanville
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Manhattanville\nTV: NEC Front Row\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13489&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13470-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261229T200000Z
+DTEND:20261229T220000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Bloomfield College
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Bloomfield College\n
+URL:https://fduknights.com/calendar.aspx?game_id=13470&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13485-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20261230T000000Z
+DTEND:20261230T020000Z
+LOCATION:Villanova\, Pa., Finneran Pavilion
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Villanova
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Villanova\nTV: truTV\n
+URL:https://fduknights.com/calendar.aspx?game_id=13485&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13369-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270105T000000Z
+DTEND:20270105T020000Z
+LOCATION:North Easton\, Mass., Merkert Gymnasium
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Stonehill 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Stonehill \nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13369&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13395-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270107T000000Z
+DTEND:20270107T020000Z
+LOCATION:Chicago\, Ill., Jones Convocation Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Chicago State 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Chicago State \n
+URL:https://fduknights.com/calendar.aspx?game_id=13395&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13370-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Chicago State 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Chicago State \nTV: YES\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13370&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13398-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270109T190000Z
+DTEND:20270109T210000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs LIU
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs LIU\n
+URL:https://fduknights.com/calendar.aspx?game_id=13398&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13371-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270110T180000Z
+DTEND:20270110T200000Z
+LOCATION:Brooklyn\, N.Y., Steinberg Wellness Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball at LIU
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at LIU\nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13371&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13400-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270114T230000Z
+DTEND:20270115T010000Z
+LOCATION:Syracuse\, N.Y., Ted Grant Court at the Donald J. Savage '51 Basketball Arena
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Le Moyne
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Le Moyne\n
+URL:https://fduknights.com/calendar.aspx?game_id=13400&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13372-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270115T000000Z
+DTEND:20270115T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Le Moyne 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Le Moyne \nTV: NEC Front Row\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13372&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13520-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270115T140000Z
+DTEND:20270115T170000Z
+LOCATION:New Castle\, Del., Bowlerama
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13520&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13399-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+LOCATION:Erie\, Pa., Mercyhurst Athletic Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Mercyhurst 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Mercyhurst \n
+URL:https://fduknights.com/calendar.aspx?game_id=13399&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13521-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270116T140000Z
+DTEND:20270116T170000Z
+LOCATION:New Castle\, Del., Bowlerama
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13521&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13581-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270116T140000Z
+DTEND:20270117T000000Z
+LOCATION:Staten Island\, NY, Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Women's Track & Field at Wagner College Invitational 
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field at Wagner College Invitational \n
+URL:https://fduknights.com/calendar.aspx?game_id=13581&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13574-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270116T140000Z
+DTEND:20270117T000000Z
+LOCATION:Staten Island\, N.Y., Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Men's Track & Field at Wagner College Invitational 
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field at Wagner College Invitational \n
+URL:https://fduknights.com/calendar.aspx?game_id=13574&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13555-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270116T140000Z
+DTEND:20270116T170000Z
+LOCATION:Philadelphia\, PA
+SUMMARY:Fairleigh Dickinson University Women's Fencing vs University of Pennsylvania
+DESCRIPTION:Fairleigh Dickinson University Women's Fencing vs University of Pennsylvania\n
+URL:https://fduknights.com/calendar.aspx?game_id=13555&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13373-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270117T000000Z
+DTEND:20270117T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Mercyhurst 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Mercyhurst \nTV: NEC Front Row\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13373&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13522-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270117T140000Z
+DTEND:20270117T170000Z
+LOCATION:New Castle\, Del., Bowlerama
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 3
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 3\n
+URL:https://fduknights.com/calendar.aspx?game_id=13522&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13396-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270121T000000Z
+DTEND:20270121T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs New Haven
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs New Haven\n
+URL:https://fduknights.com/calendar.aspx?game_id=13396&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13374-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270122T000000Z
+DTEND:20270122T020000Z
+LOCATION:West Haven\, Conn. , Hazell Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball at New Haven
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at New Haven\nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13374&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13524-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270123T140000Z
+DTEND:20270123T170000Z
+LOCATION:Dover\, Del., Brunswick Doverama Lanes 
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13524&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13582-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270123T140000Z
+DTEND:20270124T000000Z
+LOCATION:Staten Island\, N.Y., Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Women's Track & Field vs METS Championships
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field vs METS Championships\n
+URL:https://fduknights.com/calendar.aspx?game_id=13582&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13575-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270123T140000Z
+DTEND:20270124T000000Z
+LOCATION:Staten Island\, N.Y., Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Men's Track & Field vs METS Championships
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field vs METS Championships\n
+URL:https://fduknights.com/calendar.aspx?game_id=13575&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13375-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270123T180000Z
+DTEND:20270123T200000Z
+LOCATION:New Britain\, Conn., Detrick Gymnasium
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Central Connecticut State
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Central Connecticut State\nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13375&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13394-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270123T190000Z
+DTEND:20270123T210000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Central Connecticut 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Central Connecticut \n
+URL:https://fduknights.com/calendar.aspx?game_id=13394&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13525-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270124T140000Z
+DTEND:20270124T170000Z
+LOCATION:Dover\, Del., Brunswick Doverama Lanes 
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13525&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13397-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+LOCATION:Staten Island\, N.Y., Spiro Sports Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Wagner 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Wagner \n
+URL:https://fduknights.com/calendar.aspx?game_id=13397&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13376-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270129T000000Z
+DTEND:20270129T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Wagner 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Wagner \nTV: YES\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13376&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13526-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270130T140000Z
+DTEND:20270130T170000Z
+LOCATION:TBD
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13526&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13556-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270130T140000Z
+DTEND:20270201T000000Z
+LOCATION:Evanston\, IL
+SUMMARY:Fairleigh Dickinson University Women's Fencing vs Northwestern University
+DESCRIPTION:Fairleigh Dickinson University Women's Fencing vs Northwestern University\n
+URL:https://fduknights.com/calendar.aspx?game_id=13556&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13393-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270130T190000Z
+DTEND:20270130T210000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Stonehill 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Stonehill \n
+URL:https://fduknights.com/calendar.aspx?game_id=13393&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13377-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270130T220000Z
+DTEND:20270131T000000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Stonehill 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Stonehill \nTV: YES\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13377&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13527-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270131T140000Z
+DTEND:20270131T170000Z
+LOCATION:TBD
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13527&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13378-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270204T000000Z
+DTEND:20270204T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Central Connecticut State
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Central Connecticut State\nTV: NEC Front Row\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13378&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13391-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270205T000000Z
+DTEND:20270205T020000Z
+LOCATION:New Britain\, Conn., Detrick Gymnasium
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Central Connecticut
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Central Connecticut\n
+URL:https://fduknights.com/calendar.aspx?game_id=13391&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13583-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270205T140000Z
+DTEND:20270206T000000Z
+LOCATION:New York\, N.Y., New York Armory
+SUMMARY:Fairleigh Dickinson University Women's Track & Field at Scarlet Knight Open
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field at Scarlet Knight Open\n
+URL:https://fduknights.com/calendar.aspx?game_id=13583&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13576-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270205T140000Z
+DTEND:20270206T000000Z
+LOCATION:New York\, N.Y., New York Armory
+SUMMARY:Fairleigh Dickinson University Men's Track & Field at Scarlet Knight Open
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field at Scarlet Knight Open\n
+URL:https://fduknights.com/calendar.aspx?game_id=13576&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13379-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+LOCATION:Chicago\, Ill., Jones Convocation Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Chicago State 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Chicago State \nTV: NEC Front Row\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13379&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13386-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270206T190000Z
+DTEND:20270206T210000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Chicago State 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Chicago State \n
+URL:https://fduknights.com/calendar.aspx?game_id=13386&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13390-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270211T230000Z
+DTEND:20270212T010000Z
+LOCATION:West Haven\, Conn. , Hazell Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball at New Haven
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at New Haven\n
+URL:https://fduknights.com/calendar.aspx?game_id=13390&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13380-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270212T000000Z
+DTEND:20270212T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs New Haven
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs New Haven\nTV: YES\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13380&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13528-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270212T140000Z
+DTEND:20270212T170000Z
+LOCATION:Milton\, Pa., Imperial Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13528&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13529-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270213T140000Z
+DTEND:20270213T170000Z
+LOCATION:Milton\, Pa., Imperial Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13529&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13597-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270213T170000Z
+DTEND:20270213T200000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs La Salle
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs La Salle\n
+URL:https://fduknights.com/calendar.aspx?game_id=13597&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13530-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270214T140000Z
+DTEND:20270214T170000Z
+LOCATION:Milton\, Pa., Imperial Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 3
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 3\n
+URL:https://fduknights.com/calendar.aspx?game_id=13530&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13381-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270218T000000Z
+DTEND:20270218T020000Z
+LOCATION:Staten Island\, N.Y., Spiro Sports Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Wagner 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Wagner \nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13381&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13392-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270218T160000Z
+DTEND:20270218T180000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Wagner 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Wagner \nTV: YES\nRadio: WFDU\nStreaming Video: http://fduknights.com/calendar.ashx/Yesnetwork.com\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\n
+URL:https://fduknights.com/calendar.aspx?game_id=13392&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13577-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270220T140000Z
+DTEND:20270222T000000Z
+LOCATION:Staten Island\, N.Y., Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Men's Track & Field vs NEC Championships
+DESCRIPTION:Fairleigh Dickinson University Men's Track & Field vs NEC Championships\n
+URL:https://fduknights.com/calendar.aspx?game_id=13577&amp;sport_id=8
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13584-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270220T140000Z
+DTEND:20270222T000000Z
+LOCATION:Staten Island\, N.Y., Ocean Breeze Complex
+SUMMARY:Fairleigh Dickinson University Women's Track & Field vs NEC Championships
+DESCRIPTION:Fairleigh Dickinson University Women's Track & Field vs NEC Championships\n
+URL:https://fduknights.com/calendar.aspx?game_id=13584&amp;sport_id=16
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13598-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270220T170000Z
+DTEND:20270220T200000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Manhattan
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Manhattan\n
+URL:https://fduknights.com/calendar.aspx?game_id=13598&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13387-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270220T190000Z
+DTEND:20270220T210000Z
+LOCATION:Brooklyn\, N.Y., Steinberg Wellness Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball at LIU
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at LIU\n
+URL:https://fduknights.com/calendar.aspx?game_id=13387&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13382-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270221T000000Z
+DTEND:20270221T020000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs LIU
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs LIU\nTV: YES\nStreaming Audio: http://fduknights.com/calendar.ashx/wfdu.fm/sports\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13382&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13769-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270222T210000Z
+DTEND:20270223T000000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Caldwell 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Caldwell \n
+URL:https://fduknights.com/calendar.aspx?game_id=13769&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13599-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+LOCATION:New Rochelle\, NY, Mazzella Field
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at Iona
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at Iona\n
+URL:https://fduknights.com/calendar.aspx?game_id=13599&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13389-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270225T220000Z
+DTEND:20270226T000000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Mercyhurst 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Mercyhurst \nTV: ESPN+\n
+URL:https://fduknights.com/calendar.aspx?game_id=13389&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13383-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270226T000000Z
+DTEND:20270226T020000Z
+LOCATION:Erie\, Pa., Mercyhurst Athletic Center
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Mercyhurst 
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Mercyhurst \nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13383&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13531-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270227T140000Z
+DTEND:20270227T170000Z
+LOCATION:TBD
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13531&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13600-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270227T160000Z
+DTEND:20270227T190000Z
+LOCATION:Vestal\, NY, Bearcats Sports Complex
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at Binghamton
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at Binghamton\n
+URL:https://fduknights.com/calendar.aspx?game_id=13600&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13384-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270227T180000Z
+DTEND:20270227T200000Z
+LOCATION:Syracuse\, N.Y., Ted Grant Court at the Donald J. Savage '51 Basketball Arena
+SUMMARY:Fairleigh Dickinson University Men's Basketball at Le Moyne
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball at Le Moyne\nTV: NEC Front Row\n
+URL:https://fduknights.com/calendar.aspx?game_id=13384&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13388-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270227T190000Z
+DTEND:20270227T210000Z
+LOCATION:Hackensack\, N.J., Bogota Savings Bank Center
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Le Moyne 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Le Moyne \n
+URL:https://fduknights.com/calendar.aspx?game_id=13388&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13532-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270228T150000Z
+DTEND:20270228T180000Z
+LOCATION:TBD
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13532&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13439-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270301T140000Z
+DTEND:20270302T210000Z
+LOCATION:Daytona Beach\, Fla. , LPGA International Golf Course
+SUMMARY:Fairleigh Dickinson University Men's Golf at Sam Ryder Intercollegiate
+DESCRIPTION:Fairleigh Dickinson University Men's Golf at Sam Ryder Intercollegiate\n
+URL:https://fduknights.com/calendar.aspx?game_id=13439&amp;sport_id=5
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13450-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270301T140000Z
+DTEND:20270302T210000Z
+LOCATION:Huntsville\, Ala. , Hampton Cove Golf Club
+SUMMARY:Fairleigh Dickinson University Women's Golf at Huntsville.org Intercollegiate
+DESCRIPTION:Fairleigh Dickinson University Women's Golf at Huntsville.org Intercollegiate\n
+URL:https://fduknights.com/calendar.aspx?game_id=13450&amp;sport_id=13
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13495-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Quarterfinal
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Quarterfinal\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13495&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13771-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270303T210000Z
+DTEND:20270304T000000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Centenary
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Centenary\n
+URL:https://fduknights.com/calendar.aspx?game_id=13771&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13385-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270304T230000Z
+DTEND:20270305T010000Z
+LOCATION:North Easton\, Mass., Merkert Gymnasium
+SUMMARY:Fairleigh Dickinson University Women's Basketball at Stonehill 
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball at Stonehill \n
+URL:https://fduknights.com/calendar.aspx?game_id=13385&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13533-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270305T140000Z
+DTEND:20270305T170000Z
+LOCATION:Smyrna\, Tenn., Smyrna Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13533&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13496-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Semifinal
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Semifinal\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13496&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13534-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270306T140000Z
+DTEND:20270306T170000Z
+LOCATION:Smyrna\, Tenn., Smyrna Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13534&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13557-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270306T140000Z
+DTEND:20270306T170000Z
+LOCATION:Easton\, PA
+SUMMARY:Fairleigh Dickinson University Women's Fencing vs Lafayette College
+DESCRIPTION:Fairleigh Dickinson University Women's Fencing vs Lafayette College\n
+URL:https://fduknights.com/calendar.aspx?game_id=13557&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13601-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Monmouth
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Monmouth\n
+URL:https://fduknights.com/calendar.aspx?game_id=13601&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13535-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270307T140000Z
+DTEND:20270307T170000Z
+LOCATION:Smyrna\, Tenn., Smyrna Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 3
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 3\n
+URL:https://fduknights.com/calendar.aspx?game_id=13535&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13498-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Quarterfinal
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Quarterfinal\n
+URL:https://fduknights.com/calendar.aspx?game_id=13498&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13497-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Men's Basketball vs Championship
+DESCRIPTION:Fairleigh Dickinson University Men's Basketball vs Championship\nTickets: https://fduknights.com/sports/2017/11/14/tickets.aspx\n
+URL:https://fduknights.com/calendar.aspx?game_id=13497&amp;sport_id=3
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13770-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+LOCATION:Schenectady\, N.Y. 
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Union 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Union \n
+URL:https://fduknights.com/calendar.aspx?game_id=13770&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13499-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Semifinal
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Semifinal\n
+URL:https://fduknights.com/calendar.aspx?game_id=13499&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13558-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270313T140000Z
+DTEND:20270313T170000Z
+LOCATION:Chapel Hill\, N.C.
+SUMMARY:Fairleigh Dickinson University Women's Fencing vs TBA
+DESCRIPTION:Fairleigh Dickinson University Women's Fencing vs TBA\n
+URL:https://fduknights.com/calendar.aspx?game_id=13558&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13602-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270313T170000Z
+DTEND:20270313T200000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Sacred Heart
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Sacred Heart\n
+URL:https://fduknights.com/calendar.aspx?game_id=13602&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13500-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+LOCATION:At Higher Seed
+SUMMARY:Fairleigh Dickinson University Women's Basketball vs Championship
+DESCRIPTION:Fairleigh Dickinson University Women's Basketball vs Championship\n
+URL:https://fduknights.com/calendar.aspx?game_id=13500&amp;sport_id=9
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13440-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270314T130000Z
+DTEND:20270316T200000Z
+LOCATION:Snow Hill\, N.C., Cutter Creek Golf Club
+SUMMARY:Fairleigh Dickinson University Men's Golf at Cutter Creek Intercollegiate
+DESCRIPTION:Fairleigh Dickinson University Men's Golf at Cutter Creek Intercollegiate\n
+URL:https://fduknights.com/calendar.aspx?game_id=13440&amp;sport_id=5
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13776-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270317T200000Z
+DTEND:20270317T230000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Mercy University
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Mercy University\n
+URL:https://fduknights.com/calendar.aspx?game_id=13776&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13536-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270319T130000Z
+DTEND:20270319T160000Z
+LOCATION:Hamilton\, N.J., Hamilton Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 1
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 1\n
+URL:https://fduknights.com/calendar.aspx?game_id=13536&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13537-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270320T130000Z
+DTEND:20270320T160000Z
+LOCATION:Hamilton\, N.J., Hamilton Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 2
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 2\n
+URL:https://fduknights.com/calendar.aspx?game_id=13537&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13603-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270320T160000Z
+DTEND:20270320T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs LIU
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs LIU\n
+URL:https://fduknights.com/calendar.aspx?game_id=13603&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13538-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270321T130000Z
+DTEND:20270321T160000Z
+LOCATION:Hamilton\, N.J., Hamilton Lanes
+SUMMARY:Fairleigh Dickinson University Women's Bowling vs Day 3
+DESCRIPTION:Fairleigh Dickinson University Women's Bowling vs Day 3\n
+URL:https://fduknights.com/calendar.aspx?game_id=13538&amp;sport_id=10
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13452-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270321T130000Z
+DTEND:20270322T200000Z
+LOCATION:Raleigh\, N.C. , Lonnie Poole Golf Course
+SUMMARY:Fairleigh Dickinson University Women's Golf at City of Oaks Collegiate
+DESCRIPTION:Fairleigh Dickinson University Women's Golf at City of Oaks Collegiate\n
+URL:https://fduknights.com/calendar.aspx?game_id=13452&amp;sport_id=13
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13772-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270325
+LOCATION:Willimantic\, Conn.
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Eastern Connecticut State
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Eastern Connecticut State\n
+URL:https://fduknights.com/calendar.aspx?game_id=13772&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13559-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270325T130000Z
+DTEND:20270328T230000Z
+LOCATION:Durham\, N.C.
+SUMMARY:Fairleigh Dickinson University Women's Fencing vs TBA
+DESCRIPTION:Fairleigh Dickinson University Women's Fencing vs TBA\n
+URL:https://fduknights.com/calendar.aspx?game_id=13559&amp;sport_id=12
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13604-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+LOCATION:Staten Island\, NY, Hameline Field
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at Wagner
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at Wagner\n
+URL:https://fduknights.com/calendar.aspx?game_id=13604&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13773-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+LOCATION:Montclair\, N.J.
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Montclair State 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Montclair State \n
+URL:https://fduknights.com/calendar.aspx?game_id=13773&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13441-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270329T130000Z
+DTEND:20270331T190000Z
+LOCATION:Pawleys Island\, S.C. , True Blue Golf Club
+SUMMARY:Fairleigh Dickinson University Men's Golf at Golfweek Intercollegiate 
+DESCRIPTION:Fairleigh Dickinson University Men's Golf at Golfweek Intercollegiate \n
+URL:https://fduknights.com/calendar.aspx?game_id=13441&amp;sport_id=5
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13605-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+LOCATION:West Haven\, CT, Kathy Zolad Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at New Haven
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at New Haven\n
+URL:https://fduknights.com/calendar.aspx?game_id=13605&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13774-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+LOCATION:Hackettstown\, N.J.
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Centenary 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Centenary \n
+URL:https://fduknights.com/calendar.aspx?game_id=13774&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13775-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+LOCATION:Hackettstown\, N.J.
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  LIU
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  LIU\n
+URL:https://fduknights.com/calendar.aspx?game_id=13775&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13606-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270403T160000Z
+DTEND:20270403T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Le Moyne
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Le Moyne\n
+URL:https://fduknights.com/calendar.aspx?game_id=13606&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13442-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270405T120000Z
+DTEND:20270406T035959Z
+LOCATION:Galloway Township\, N.J. 
+SUMMARY:Fairleigh Dickinson University Men's Golf at Wildcat Spring Invitational 
+DESCRIPTION:Fairleigh Dickinson University Men's Golf at Wildcat Spring Invitational \n
+URL:https://fduknights.com/calendar.aspx?game_id=13442&amp;sport_id=5
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13453-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270405T120000Z
+DTEND:20270406T200000Z
+LOCATION:Hastings-on-Hudson\, N.Y. 
+SUMMARY:Fairleigh Dickinson University Women's Golf at Saint John's Women's Invitational 
+DESCRIPTION:Fairleigh Dickinson University Women's Golf at Saint John's Women's Invitational \n
+URL:https://fduknights.com/calendar.aspx?game_id=13453&amp;sport_id=13
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13454-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270410T130000Z
+DTEND:20270411T200000Z
+LOCATION:Piscataway\, N.J. , Rutgers University Golf Club
+SUMMARY:Fairleigh Dickinson University Women's Golf at Rutgers University
+DESCRIPTION:Fairleigh Dickinson University Women's Golf at Rutgers University\n
+URL:https://fduknights.com/calendar.aspx?game_id=13454&amp;sport_id=13
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13607-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270410T160000Z
+DTEND:20270410T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Howard
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Howard\n
+URL:https://fduknights.com/calendar.aspx?game_id=13607&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13777-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+LOCATION:Fairfield\, Conn.
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Sacred Heart
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Sacred Heart\n
+URL:https://fduknights.com/calendar.aspx?game_id=13777&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13608-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270414T180000Z
+DTEND:20270414T210000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Central Connecticut 
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Central Connecticut \n
+URL:https://fduknights.com/calendar.aspx?game_id=13608&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13609-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270417T160000Z
+DTEND:20270417T190000Z
+LOCATION:North Easton\, MA, W.B. Mason Stadium 
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at Stonehill
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at Stonehill\n
+URL:https://fduknights.com/calendar.aspx?game_id=13609&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13779-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270418T160000Z
+DTEND:20270418T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Mercyhurst 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Mercyhurst \n
+URL:https://fduknights.com/calendar.aspx?game_id=13779&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13778-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270418T200000Z
+DTEND:20270418T230000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Manhattan 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Manhattan \n
+URL:https://fduknights.com/calendar.aspx?game_id=13778&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13610-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+LOCATION:Dover\, DE, Drass Field
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse at Delaware State
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse at Delaware State\n
+URL:https://fduknights.com/calendar.aspx?game_id=13610&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13781-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270424T160000Z
+DTEND:20270424T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  St. Thomas Aquinas 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  St. Thomas Aquinas \n
+URL:https://fduknights.com/calendar.aspx?game_id=13781&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13780-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270424T200000Z
+DTEND:20270424T230000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Flag Football  Sacred Heart 
+DESCRIPTION:Fairleigh Dickinson University Women's Flag Football  Sacred Heart \n
+URL:https://fduknights.com/calendar.aspx?game_id=13780&amp;sport_id=55
+PRIORITY:3
+END:VEVENT
+BEGIN:VEVENT
+UID:vcal_13611-fduknights.com
+DTSTAMP:20261213T184150Z
+DTSTART:20270501T160000Z
+DTEND:20270501T190000Z
+LOCATION:Teaneck\, N.J., Macron Stadium
+SUMMARY:Fairleigh Dickinson University Women's Lacrosse vs Mercyhurst
+DESCRIPTION:Fairleigh Dickinson University Women's Lacrosse vs Mercyhurst\n
+URL:https://fduknights.com/calendar.aspx?game_id=13611&amp;sport_id=51
+PRIORITY:3
+END:VEVENT
+END:VCALENDAR
