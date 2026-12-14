@@ -54,7 +54,7 @@ Fill these in as the project grows.
 - `npm run dev`: local dev server at http://localhost:3000
 - `npm run build`: production build (run before opening a PR; Vercel runs the same build)
 - `npm run lint`: lint
-- `npm test`: run tests (not set up yet; Vitest arrives with the ICS importer)
+- `npm test`: run all tests once (Vitest; files in `tests/`, timezone pinned to Pacific/Auckland on purpose). `npm run test:watch` re-runs on save
 - `npx supabase migration new <name>`: create a new migration file in `supabase/migrations/` (the CLI is a pinned dev dependency; config is `supabase/config.jsonc`)
 - `npx supabase db push --remote --dry-run`, then `npx supabase db push --remote`: apply migrations to the linked (real) project, only from `main` after the PR is merged. Without `--remote`, CLI v3 targets a local Docker database
 - `npx supabase migration list --remote`: compare local migration files with what the real project has applied
