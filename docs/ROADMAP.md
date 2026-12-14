@@ -3,7 +3,7 @@
 **Target:** MVP live for the first week of spring classes (classes begin **Tue Jan 19, 2027**).
 **Rule:** feature freeze on **Sat Jan 16**. After that, only bug fixes. New ideas go in a GitHub issue labeled `later`.
 
-Each milestone below becomes a **GitHub Milestone**, and each checkbox becomes a **GitHub Issue**. (Ask Claude Code: *"Create GitHub milestones and issues from docs/ROADMAP.md using the gh CLI."*)
+Each checkbox below is a **GitHub Issue** (#13 to #42), all in one **MVP** milestone, due **Mon Dec 28** (the build target; January items are real-game testing and launch prep). Anything not needed for launch goes in the **Later** milestone with the `later` label. Non-code checkboxes (games, outreach, slides) carry the `task` label and need no branch or PR.
 
 Game dates and times come from the fduknights.com schedule as of Dec 10, 2026. Confirm them in the app as the season goes on, since schedules change.
 
@@ -43,7 +43,9 @@ Ship something on day one, even if it's ugly.
 ## M2: Accounts and check-in (Dec 24 to 30; lighter week, it's Christmas)
 
 - [ ] Sign-in with a 6-digit email code, limited to `@student.fdu.edu`
+- [ ] Set up a real email sender (custom SMTP) in Supabase, **raise the auth email rate limit above the default 30 an hour**, and test sign-in emails to several `@student.fdu.edu` addresses (check they don't land in spam). *Moved up from M5: the built-in sender only reaches your own Supabase team, so the field-test host and beta testers couldn't sign in without it.*
 - [ ] First-run screen: pick team and display name
+- [ ] Set up local Supabase in Docker (step-by-step instructions in issue #17)
 - [ ] Migration: profiles and check-ins, with Row Level Security policies
 - [ ] Host Mode: a rotating QR code (HMAC token, 30-second slots)
 - [ ] Check-in route with every validation rule from PRD section 5, with tests
@@ -77,7 +79,6 @@ Ship something on day one, even if it's ugly.
 - [ ] Privacy page and a short "How it works" screen
 - [ ] **Rep kit** for SAAC reps: a sign-up QR code, a 3-sentence explainer, and the ask ("get your team signed up at practice this week")
 - [ ] A short SAAC slide or announcement for the first spring meeting
-- [ ] Set up a real email sender (custom SMTP) in Supabase, **raise the auth email rate limit above the default 30 an hour**, and test sign-in emails to several `@student.fdu.edu` addresses (check they don't land in spam)
 - [ ] Check that nothing breaks with 50 people checking in within one minute
 
 ## Launch: spring semester

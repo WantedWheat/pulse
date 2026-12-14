@@ -31,6 +31,7 @@ Before building any feature, read `docs/PRD.md` (what and why) and `docs/ROADMAP
 ## Conventions
 
 - Branch names: `feat/<short-name>`, `fix/<short-name>`, `chore/<short-name>`
+- Issues live in two GitHub milestones: **MVP** (in build order; issue numbers follow the order) and **Later**. Labels: `task` = non-code work (field tests, outreach, slides) with no branch or PR, closed by hand; `chore` = tooling, setup or docs; `later` = not before launch (goes in the Later milestone). Feature issues have no label.
 - Commit messages: short, imperative, with the issue number, for example `Add ICS importer (#4)`
 - Never commit secrets. Keys live in `.env.local` (gitignored). List variable *names*, not values, in `.env.example`.
 - Database changes only through migration files in `supabase/migrations/`. Never edit the production database by hand.
